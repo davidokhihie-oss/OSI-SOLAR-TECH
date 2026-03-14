@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSI Solar Tech | Powering Homes. Empowering Futures.</title>
+  <meta name="description" content="OSI Solar Tech provides professional solar installations, inverter systems, lithium batteries, and reliable power solutions across Benin and other states in Nigeria." />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7fbff;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(8, 36, 92, 0.96);
+      backdrop-filter: blur(8px);
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #ffd84d;
+      letter-spacing: 0.5px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd84d;
+    }
+
+    .hero {
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 8%;
+      background:
+        linear-gradient(rgba(8,36,92,0.82), rgba(8,36,92,0.82)),
+        url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 850px;
+      animation: fadeUp 1s ease;
+    }
+
+    .hero-content h1 {
+      font-size: 3.2rem;
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      max-width: 720px;
+      margin: 0 auto 28px;
+      color: #e5edf9;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: #ffd84d;
+      color: #08245c;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      background: #fff;
+    }
+
+    .btn-secondary {
+      border: 2px solid #fff;
+      color: #fff;
+    }
+
+    .btn-secondary:hover {
+      background: #fff;
+      color: #08245c;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+      font-size: 2.2rem;
+      color: #08245c;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: #6b7280;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .about-wrap {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 35px;
+      align-items: center;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .about-wrap img {
+      width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    }
+
+    .about-text h3 {
+      color: #08245c;
+      font-size: 1.7rem;
+      margin-bottom: 15px;
+    }
+
+    .about-text p {
+      margin-bottom: 15px;
+      color: #374151;
+    }
+
+    .stats {
+      background: linear-gradient(90deg, #08245c, #0d3a8c);
+      color: white;
+      border-radius: 18px;
+      max-width: 1200px;
+      margin: auto;
+      padding: 35px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+
+    .stat h3 {
+      font-size: 2rem;
+      color: #ffd84d;
+      margin-bottom: 5px;
+    }
+
+    .grid {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+      transition: 0.35s ease;
+      border: 1px solid #eef2f7;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.10);
+    }
+
+    .card h3 {
+      color: #08245c;
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+    }
+
+    .highlight {
+      background: #ffffff;
+    }
+
+    .why-grid {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .why-item {
+      background: #fff;
+      padding: 22px;
+      border-radius: 14px;
+      border-left: 5px solid #ffd84d;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.06);
+    }
+
+    .cta {
+      background: linear-gradient(rgba(8,36,92,0.92), rgba(8,36,92,0.92)),
+        url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      border-radius: 18px;
+      max-width: 1200px;
+      margin: auto;
+      padding: 60px 25px;
+    }
+
+    .cta h2 {
+      font-size: 2.1rem;
+      margin-bottom: 12px;
+    }
+
+    .quote-form {
+      max-width: 760px;
+      margin: auto;
+      background: #fff;
+      padding: 35px;
+      border-radius: 18px;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+    }
+
+    .quote-form input,
+    .quote-form textarea {
+      width: 100%;
+      padding: 15px;
+      margin-bottom: 16px;
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      outline: none;
+      font-size: 0.95rem;
+    }
+
+    .quote-form button {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      background: #08245c;
+      color: white;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .quote-form button:hover {
+      background: #0d3a8c;
+    }
+
+    .contact-box {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 35px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+    }
+
+    .contact-box p {
+      margin: 10px 0;
+      font-size: 1.05rem;
+    }
+
+    footer {
+      background: #08245c;
+      color: #fff;
+      text-align: center;
+      padding: 22px;
+      margin-top: 30px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      width: 62px;
+      height: 62px;
+      right: 22px;
+      bottom: 22px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      font-size: 30px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+      z-index: 999;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 900px) {
+      .about-wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-content h1 {
+        font-size: 2.4rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      nav a {
+        margin: 6px 10px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 90px 6% 70px;
+      }
+
+      .hero-content h1 {
+        font-size: 2rem;
+      }
+
+      section {
+        padding: 65px 6%;
+      }
+
+      .section-title h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">OSI Solar Tech</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#products">Products</a>
+      <a href="#quote">Quote</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Reliable Solar Energy for Homes, Shops & Businesses</h1>
+      <p>
+        OSI Solar Tech delivers dependable solar installations, inverter systems, lithium batteries,
+        and complete power backup solutions across Benin and other states in Nigeria.
+      </p>
+      <div class="hero-buttons">
+        <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
+        <a href="https://wa.me/2349073418425" target="_blank" class="btn btn-secondary">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-title">
+      <h2>About OSI Solar Tech</h2>
+      <p>Powering Homes. Empowering Futures.</p>
+    </div>
+    <div class="about-wrap">
+      <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1200&q=80" alt="Solar installation">
+      <div class="about-text">
+        <h3>Your Trusted Solar Energy Partner</h3>
+        <p>
+          OSI Solar Tech is a professional solar solutions brand committed to helping homes, offices,
+          shops, and businesses enjoy reliable electricity through quality solar systems and expert installation.
+        </p>
+        <p>
+          We provide solar panel installation, inverter setup, lithium battery supply, system maintenance,
+          wiring, and custom energy planning tailored to your budget and power needs.
+        </p>
+        <p>
+          Whether you need backup power for your home or a complete solar solution for your business,
+          OSI Solar Tech is ready to deliver dependable results.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="stats">
+      <div class="stat">
+        <h3>100+</h3>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat">
+        <h3>24/7</h3>
+        <p>Customer Support</p>
+      </div>
+      <div class="stat">
+        <h3>5+</h3>
+        <p>Core Solar Services</p>
+      </div>
+      <div class="stat">
+        <h3>Nationwide</h3>
+        <p>Service Reach</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlight" id="services">
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>Professional solar and backup power services you can trust.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>Solar Installation</h3>
+        <p>Complete solar system installation for homes, offices, shops, and commercial spaces.</p>
+      </div>
+      <div class="card">
+        <h3>Inverter Setup</h3>
+        <p>Professional inverter installation and configuration for efficient power backup.</p>
+      </div>
+      <div class="card">
+        <h3>Lithium Battery Supply</h3>
+        <p>High-performance lithium battery solutions for long-lasting energy storage.</p>
+      </div>
+      <div class="card">
+        <h3>System Maintenance</h3>
+        <p>Maintenance, fault diagnosis, repairs, and upgrades for solar systems.</p>
+      </div>
+      <div class="card">
+        <h3>Electrical Wiring</h3>
+        <p>Safe and professional wiring with proper integration into your power system.</p>
+      </div>
+      <div class="card">
+        <h3>Energy Consultation</h3>
+        <p>Load assessment and expert recommendations for the best solar setup within your budget.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="section-title">
+      <h2>Products We Supply</h2>
+      <p>Quality components built for performance and long-term reliability.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>Solar Panels</h3>
+        <p>Efficient solar panels designed for strong energy generation and durability.</p>
+      </div>
+      <div class="card">
+        <h3>Inverters</h3>
+        <p>Pure sine wave and hybrid inverters for stable, clean, and efficient power conversion.</p>
+      </div>
+      <div class="card">
+        <h3>Lithium Batteries</h3>
+        <p>Modern lithium battery systems for better backup, longer life, and faster charging.</p>
+      </div>
+      <div class="card">
+        <h3>Charge Controllers</h3>
+        <p>Reliable MPPT and PWM controllers to maximize charging efficiency and battery safety.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Why Choose Us</h2>
+      <p>We deliver quality, trust, and dependable power solutions.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">✔ Professional and reliable installation services</div>
+      <div class="why-item">✔ Quality products and trusted solar components</div>
+      <div class="why-item">✔ Tailored solutions for your budget and power needs</div>
+      <div class="why-item">✔ Available in Benin and across different states in Nigeria</div>
+      <div class="why-item">✔ Fast response, support, and customer satisfaction</div>
+      <div class="why-item">✔ Clean, efficient, and long-lasting energy systems</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h2>Ready to Switch to Reliable Solar Power?</h2>
+      <p>Let OSI Solar Tech help you power your home or business with confidence.</p>
+      <br>
+      <a href="#quote" class="btn btn-primary">Request a Free Quote</a>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="section-title">
+      <h2>Request a Quote</h2>
+      <p>Tell us what you need and we’ll recommend the right solar solution.</p>
+    </div>
+    <div class="quote-form">
+      <form onsubmit="sendToWhatsApp(event)">
+        <input type="text" id="name" placeholder="Your Full Name" required />
+        <input type="tel" id="phone" placeholder="Your Phone Number" required />
+        <input type="text" id="location" placeholder="Your Location" required />
+        <textarea id="message" rows="5" placeholder="Tell us the solar system or service you need..." required></textarea>
+        <button type="submit">Send Quote Request</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-title">
+      <h2>Contact Us</h2>
+      <p>Reach out today for trusted solar energy solutions.</p>
+    </div>
+    <div class="contact-box">
+      <p><strong>Business Name:</strong> OSI Solar Tech</p>
+      <p><strong>Slogan:</strong> Powering Homes. Empowering Futures.</p>
+      <p><strong>Phone / WhatsApp:</strong> 09073418425</p>
+      <p><strong>Coverage:</strong> Benin and other states in Nigeria</p>
+      <p><strong>Email:</strong> osisolartech@gmail.com</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 OSI Solar Tech. All rights reserved.</p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/2349073418425" target="_blank" title="Chat on WhatsApp">💬</a>
+
+  <script>
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const phone = document.getElementById("phone").value;
+      const location = document.getElementById("location").value;
+      const message = document.getElementById("message").value;
+
+      const text = `Hello OSI Solar Tech,%0A%0AMy name is ${name}.%0APhone: ${phone}%0ALocation: ${location}%0A%0AI need this service:%0A${message}`;
+      const whatsappURL = `https://wa.me/2349073418425?text=${text}`;
+
+      window.open(whatsappURL, "_blank");
+    }
+  </script>
+
+</body>
+</html>
